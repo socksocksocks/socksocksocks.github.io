@@ -8,7 +8,15 @@
 
     <style>
         body {
-            background: linear-gradient(135deg, #c8e6c9, #f8f6f0);
+            background: linear-gradient(
+                135deg,
+                #d8c8eb,
+                #f8f6f0,
+                #d8c8eb
+            );
+            background-size: 400% 400%;
+            animation: gradientShift 20s ease infinite;
+
             color: black;
             font-family: "Times New Roman", Times, serif;
             display: flex;
@@ -16,6 +24,18 @@
             align-items: center;
             height: 100vh;
             margin: 0;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
         }
 
         h1 {
